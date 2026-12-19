@@ -3,19 +3,19 @@
 # Scott Peterman
 
 **Network tooling built by a network engineer.**
-30 years in DC, core and peering. Everything here is open source, self-hosted, and runs with no external services.
+Everything here is open source.
 
 </div>
 
 ---
 
-### [netbridgeng](https://github.com/scottpeterman/netbridgeng): your switch, rendered your way!
+### [pybenchide](https://github.com/scottpeterman/pybenchide): a Python debugger that feels like PyCharm's, in a native Qt window
 
-<a href="https://github.com/scottpeterman/netbridgeng"><img src="https://raw.githubusercontent.com/scottpeterman/netbridgeng/main/screenshots/screenshots.gif" width="100%" alt="netbridgeng: 3D neighbor radar, port utilization skyline, chassis environment, BGP and OSPF views"></a>
+<a href="https://github.com/scottpeterman/pybenchide"><img src="https://raw.githubusercontent.com/scottpeterman/pybenchide/main/screenshots/screenshots.gif" width="100%" alt="pybenchide: paused at a breakpoint, Run and Debug side by side, run configurations, Evaluate Expression, hover values, completion, Find References and terminals"></a>
 
-A switch already holds live, structured data about its neighbors, ports, sensors and routing sessions. netbridgeng pulls it over SSH and draws it as a 3D bridge: neighbor radar, port-utilization skyline, see-through chassis, BGP shields, OSPF map, and the device's own CLI. Arista EOS and Juniper Junos. A proof of concept with a point: as customers, we decide what our equipment looks like.
+Breakpoints, stepping, variables, watches and Evaluate Expression over debugpy, the debugger VS Code uses, with completion, go to definition, find references and diagnostics from jedi-language-server run by the project's own interpreter. Run and Debug sit side by side, each run gets its own tab, and any number go at once: a poller under Run while the inventory script is paused under Debug. C++/Qt on the anyeditqt editor and anytermqt terminals. In daily use on netmiko scripts against live devices.
 
-`pip install netbridgeng` &nbsp;·&nbsp; then open `http://127.0.0.1:8470/?demo`
+Linux, macOS and Windows packages on the [releases page](https://github.com/scottpeterman/pybenchide/releases)
 
 ---
 
