@@ -39,7 +39,7 @@ Linux, macOS and Windows packages on the [releases page](https://github.com/scot
 <p><i>Network state time-lapse</i></p>
 <a href="https://github.com/scottpeterman/netlapse"><img src="https://raw.githubusercontent.com/scottpeterman/netlapse/main/screenshots/template_lab.png" width="100%" alt="netlapse Template Lab: raw show output auto-matched to a TextFSM template with scored, parsed records"></a>
 <p>An Oxidized replacement that captures any CLI output, not just configs. ARP, BGP, routes and interfaces are parsed to structured JSON, versioned, and diffed semantically. One Search finds an IP, MAC, ASN or serial across the fleet, and an Oxidized-compatible API puts its configs and diffs inside LibreNMS. Shown: the Template Lab, where the output selects its own TextFSM template.</p>
-<p><code>pip install git+https://github.com/scottpeterman/netlapse</code></p>
+<pre>pip install git+https://github.com/scottpeterman/netlapse</pre>
 </td>
 </tr>
 <tr>
@@ -74,6 +74,7 @@ Three native apps that install together from the Microsoft Store: no admin right
 
 - **[anytermqt](https://github.com/scottpeterman/anytermqt)**: native Qt terminal widget with PySide6 bindings
 - **[anyeditqt](https://github.com/scottpeterman/anyeditqt)**: C++/Qt6 code editor with ace's 198 grammars ported to native code
+- **[anyfileqt](https://github.com/scottpeterman/anyfileqt)**: C++/Qt6 Explorer-style file manager, with a copy engine that runs off the UI thread
 - **[AutiobooksQTa](https://github.com/scottpeterman/autiobooksqta)**: EPUB to m4b audiobooks with Kokoro TTS
 
 ## Off hours: the arcade
