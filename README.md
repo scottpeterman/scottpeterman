@@ -13,7 +13,13 @@ Everything here is open source.
 
 <a href="https://github.com/scottpeterman/pybenchide"><img src="https://raw.githubusercontent.com/scottpeterman/scottpeterman/refs/heads/main/pybenchide.gif" width="100%" alt="pybenchide: paused at a breakpoint, Run and Debug side by side, run configurations, Evaluate Expression, hover values, completion, Find References and terminals"></a>
 
-Breakpoints, stepping, variables, watches and Evaluate Expression over debugpy, the debugger VS Code uses, with completion, go to definition, find references and diagnostics from jedi-language-server run by the project's own interpreter. Run and Debug sit side by side, each run gets its own tab, and any number go at once: a poller under Run while the inventory script is paused under Debug. C++/Qt on the anyeditqt editor and anytermqt terminals. In daily use on netmiko scripts against live devices.
+Breakpoints, stepping, variables, watches and Evaluate Expression over debugpy, the debugger VS Code uses, with completion, go to definition, find references and diagnostics from jedi-language-server run by the project's own interpreter. Run and Debug sit side by side, each run gets its own tab, and any number go at once: a poller under Run while the inventory script is paused under Debug. In daily use on netmiko scripts against live devices.
+
+**Built from** three components, each usable on its own:
+
+- [anyeditqt](https://github.com/scottpeterman/anyeditqt): the editor. A native code editor with highlighting for 198 languages that stays fast on million-line files.
+- [anytermqt](https://github.com/scottpeterman/anytermqt): the terminals. A native terminal widget in C++/Qt, with PySide6 wheels for your own apps.
+- [anyfileqt](https://github.com/scottpeterman/anyfileqt): the project tree and its file operations. An Explorer-style file manager.
 
 Linux, macOS and Windows packages on the [releases page](https://github.com/scottpeterman/pybenchide/releases)
 
